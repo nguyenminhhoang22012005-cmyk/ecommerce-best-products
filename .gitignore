@@ -1,0 +1,6 @@
+*.csv.gz
+*.parquet
+report.html
+data/
+reports/
+__pycache__/
