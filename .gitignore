@@ -2,5 +2,5 @@
 *.parquet
 report.html
 data/
-reports/
+Git/
 __pycache__/
