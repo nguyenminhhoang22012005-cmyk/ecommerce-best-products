@@ -4,3 +4,5 @@ report.html
 data/
 Git/
 __pycache__/
+!reports/figures/
+!reports/figures/*.png

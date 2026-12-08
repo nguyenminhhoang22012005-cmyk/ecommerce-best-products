@@ -54,6 +54,4 @@ Toàn bộ lựa chọn và lý do nằm trong [decisions.md](decisions.md). Hai
 - Không có giá vốn nên chưa biết sản phẩm nào có lợi nhuận cao nhất.
 - Dữ liệu chỉ có sự kiện thêm giỏ và mua (đã bỏ lượt xem), nên conversion chỉ phản ánh giai đoạn cuối của hành trình mua.
 
-## Nguồn dữ liệu
 
-Dữ liệu giao dịch thương mại điện tử của REES46, đã được lọc trong tài liệu của sách (bỏ sự kiện xem sản phẩm, chỉ giữ người dùng đã đăng ký). Bối cảnh công ty là tình huống giả định trong sách của David Asboth.
